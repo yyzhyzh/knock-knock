@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Knock-Knock Support</title>
+  <style>
+    :root { --black:#050706; --green:#39ef72; --dim:#16883c; --line:#124b25; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--black); color:var(--green); font-family:"Menlo","SFMono-Regular",monospace; }
+    main { width:min(760px,calc(100% - 36px)); margin:0 auto; padding:72px 0 110px; }
+    nav { margin-bottom:40px; color:var(--dim); font-size:14px; }
+    a { color:var(--green); text-underline-offset:4px; }
+    .prompt { color:var(--dim); font-size:14px; }
+    h1 { margin:18px 0 48px; font-size:clamp(34px,8vw,68px); font-weight:400; text-shadow:0 0 16px #1fe35f55; }
+    dl { margin:0; border-top:1px solid var(--line); }
+    .item { padding:28px 0; border-bottom:1px solid var(--line); }
+    dt { font-size:17px; margin-bottom:12px; }
+    dd { margin:0; color:#b4efc3; font-family:"Georgia",serif; font-size:17px; line-height:1.8; }
+    code { color:var(--green); font-family:"Menlo","SFMono-Regular",monospace; }
+    footer { margin-top:44px; color:var(--dim); font-size:14px; line-height:1.8; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="support.html" lang="zh-CN">中文</a> · <a href="index.html">Knock-Knock</a></nav>
+    <div class="prompt">knock-knock@wrist:~$ help --human</div>
+    <h1>Knock-Knock Support</h1>
+    <dl>
+      <div class="item"><dt>Q. I can't find Knock-Knock on my watch.</dt><dd>Make sure your iPhone and Apple Watch are paired, then open the Watch app on iPhone and install Knock-Knock from “Available Apps.” If the version number has not changed, remove the old build from the watch before installing.</dd></div>
+      <div class="item"><dt>Q. Why am I not getting any knocks?</dt><dd>Open Knock-Knock on the watch first and allow notifications. Then open the About screen on iPhone and check the “Watch” line for authorized, synced, and scheduled: on the Terminal skin tap <code>about</code> in the top right; on the Windows 98 skin choose “Help › About Knock-Knock.”</dd></div>
+      <div class="item"><dt>Q. Can I change the time or number of knocks?</dt><dd>No. Knock-Knock always knocks three times a day at random, between 9:00 a.m. and 10:00 p.m. For hours when you do not want to be interrupted, use watchOS Sleep or a Focus.</dd></div>
+      <div class="item"><dt>Q. Are my questions uploaded anywhere?</dt><dd>No. Questions are stored on your devices and sync only between your own iPhone and Apple Watch. See the <a href="privacy-policy-en.html">privacy policy</a> for details.</dd></div>
+      <div class="item"><dt>Q. Still stuck. How do I get in touch?</dt><dd><a href="https://github.com/yyzhyzh/knock-knock/issues/new">Open an issue on GitHub</a>. Do not include private or sensitive information in an issue.</dd></div>
+    </dl>
+    <footer>Knock-Knock 1.0 · No accounts. No cloud.</footer>
+  </main>
+</body>
+</html>

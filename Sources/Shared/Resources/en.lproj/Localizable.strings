@@ -1,0 +1,37 @@
+"default.question.1" = "Am I doing what I chose right now, or am I on autopilot?";
+"default.question.2" = "If today were day one of version three, what would I do now?";
+"default.question.3" = "When this is done, will I feel restored or more drained?";
+
+"notification.title" = "Knock, knock.";
+"watch.empty" = "No questions.";
+
+"style.terminal" = "Terminal";
+"style.windows98" = "Windows 98";
+"style.switch" = "Switch Skin";
+"style.current" = "● Current";
+
+"about.title" = "About Knock-Knock";
+"about.name" = "Knock-Knock";
+"about.introduction.title" = "About";
+"about.introduction" = "Knock-Knock has only one function: to disrupt your attention at unpredictable moments throughout the day.\n\nDeveloped by frontier AI models.";
+"about.watch" = "Watch";
+"about.version" = "Version %@ (Build %@)";
+
+"win98.help" = "Help";
+"win98.about.menu" = "About Knock-Knock…";
+"win98.questions" = "Questions (%d / %d)";
+"win98.add" = "Add";
+"win98.delete" = "Delete";
+"win98.ok" = "OK";
+"win98.empty" = "(The list is empty.)";
+
+"watch.status.none" = "No report yet. Open Knock-Knock on Apple Watch to update.";
+"watch.status.denied" = "Notifications are not allowed. The watch will not knock.";
+"watch.status.not_determined" = "Notifications have not been requested. Open Knock-Knock on Apple Watch to request access.";
+"watch.status.unknown" = "Notification status is unknown.";
+"watch.status.not_synced" = "Notifications are allowed. Configuration has not synced to the watch.";
+"watch.status.schedule_failed" = "Notifications are allowed. Scheduling failed: %@";
+"watch.status.empty" = "Notifications are allowed. The question list is empty, so nothing is scheduled.";
+"watch.status.no_future" = "Notifications are allowed. Nothing is currently scheduled.";
+"watch.status.next_unknown" = "Unknown";
+"watch.status.scheduled" = "%d scheduled · Next %@";

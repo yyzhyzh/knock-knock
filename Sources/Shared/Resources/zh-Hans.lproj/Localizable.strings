@@ -1,0 +1,37 @@
+"default.question.1" = "此刻我在做自己选的事，还是在自动驾驶？";
+"default.question.2" = "如果今天是版本三的第一天，我现在会做什么？";
+"default.question.3" = "这件事做完我会回血还是更累？";
+
+"notification.title" = "叩、叩。";
+"watch.empty" = "题库是空的";
+
+"style.terminal" = "终端";
+"style.windows98" = "Windows 98";
+"style.switch" = "切换皮肤";
+"style.current" = "● 当前";
+
+"about.title" = "关于 Knock-Knock";
+"about.name" = "Knock-Knock";
+"about.introduction.title" = "产品介绍";
+"about.introduction" = "Knock-Knock 唯一的功能，就是每天不定时破坏你的注意力。\n\n本产品由世界前沿模型开发。";
+"about.watch" = "手表";
+"about.version" = "版本 %@（内部版本 %@）";
+
+"win98.help" = "帮助";
+"win98.about.menu" = "关于 Knock-Knock…";
+"win98.questions" = "题目（%d / %d）";
+"win98.add" = "新增";
+"win98.delete" = "删除";
+"win98.ok" = "确定";
+"win98.empty" = "（列表为空。）";
+
+"watch.status.none" = "尚未回报。手表端打开 Knock-Knock 后更新。";
+"watch.status.denied" = "通知未允许。手表不会敲。";
+"watch.status.not_determined" = "通知尚未请求。手表端打开 Knock-Knock 后请求。";
+"watch.status.unknown" = "通知状态未知。";
+"watch.status.not_synced" = "通知已允许。配置尚未同步到手表。";
+"watch.status.schedule_failed" = "通知已允许。排程失败：%@";
+"watch.status.empty" = "通知已允许。题库为空，没有未来计划。";
+"watch.status.no_future" = "通知已允许。当前没有未来计划。";
+"watch.status.next_unknown" = "未知";
+"watch.status.scheduled" = "已排 %d 次 · 下一次 %@";

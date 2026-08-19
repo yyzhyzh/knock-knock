@@ -1,0 +1,56 @@
+name: Knock
+options:
+  bundleIdPrefix: com.zh
+  # 中文系统显示中文，英文系统显示英文；其他语言回退英文。
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    GENERATE_INFOPLIST_FILE: YES
+    CURRENT_PROJECT_VERSION: 6
+    MARKETING_VERSION: 1.0.0
+    CODE_SIGN_STYLE: Automatic
+    # 无自研加密，上传后跳过出口合规问卷
+    INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+    # 付费团队（本机 keychain 里有其 Apple Distribution 证书）
+    DEVELOPMENT_TEAM: R4U73XNJKS
+
+targets:
+  Knock:
+    type: application
+    platform: iOS
+    sources:
+      - Sources/Shared
+      - Sources/iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zh.knock
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: "Knock-Knock"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait"
+        # 启动屏保持黑色；SwiftUI 接管后再由当前皮设置自己的明暗模式
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: KnockWatch
+
+  KnockWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - Sources/Shared
+      - Sources/Watch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zh.knock.watchkitapp
+        INFOPLIST_KEY_CFBundleDisplayName: "Knock-Knock"
+        INFOPLIST_KEY_WKApplication: YES
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: com.zh.knock
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Knock-Knock 支持</title>
+  <style>
+    :root { --black:#050706; --green:#39ef72; --dim:#16883c; --line:#124b25; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--black); color:var(--green); font-family:"Menlo","SFMono-Regular",monospace; }
+    main { width:min(760px,calc(100% - 36px)); margin:0 auto; padding:72px 0 110px; }
+    nav { margin-bottom:40px; color:var(--dim); font-size:14px; }
+    a { color:var(--green); text-underline-offset:4px; }
+    .prompt { color:var(--dim); font-size:14px; }
+    h1 { margin:18px 0 48px; font-size:clamp(34px,8vw,68px); font-weight:400; text-shadow:0 0 16px #1fe35f55; }
+    dl { margin:0; border-top:1px solid var(--line); }
+    .item { padding:28px 0; border-bottom:1px solid var(--line); }
+    dt { font-size:17px; margin-bottom:12px; }
+    dd { margin:0; color:#b4efc3; font-family:"Songti SC","STSong",serif; font-size:17px; line-height:1.8; }
+    code { color:var(--green); font-family:inherit; }
+    footer { margin-top:44px; color:var(--dim); font-size:14px; line-height:1.8; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="support-en.html" lang="en">English</a> · <a href="index.html">Knock-Knock</a></nav>
+    <div class="prompt">knock-knock@wrist:~$ help --human</div>
+    <h1>Knock-Knock 支持</h1>
+    <dl>
+      <div class="item"><dt>Q. 手表上找不到 Knock-Knock？</dt><dd>先确认 iPhone 与 Apple Watch 已配对，再打开 iPhone 的 Watch App，在“可用 App”里安装 Knock-Knock。若版本号没有变化，请先从手表移除旧版再安装。</dd></div>
+      <div class="item"><dt>Q. 为什么没有收到提醒？</dt><dd>请先在手表上打开 Knock-Knock，并允许通知。然后在 iPhone 端打开关于页，检查“手表”一行是否显示已授权、已同步且已排程：终端皮点右上角 <code>about</code>，Windows 98 皮点“帮助 › 关于 Knock-Knock”。</dd></div>
+      <div class="item"><dt>Q. 可以改提醒时间或次数吗？</dt><dd>不可以。Knock-Knock 固定每天随机敲三次，落在 09:00–22:00；不想被打扰的时段请使用 watchOS 的睡眠或专注模式。</dd></div>
+      <div class="item"><dt>Q. 我的题目会上传吗？</dt><dd>不会。题目只保存在你的设备上，并在你自己的 iPhone 与 Apple Watch 之间同步。完整说明见<a href="privacy-policy.html">隐私政策</a>。</dd></div>
+      <div class="item"><dt>Q. 还有问题，怎么联系？</dt><dd>请在 GitHub 上<a href="https://github.com/yyzhyzh/knock-knock/issues/new">提交一个 Issue</a>。请勿在 Issue 中填写私人或敏感信息。</dd></div>
+    </dl>
+    <footer>Knock-Knock 1.0 · 无账号、无云端。</footer>
+  </main>
+</body>
+</html>
